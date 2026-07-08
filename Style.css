@@ -1,0 +1,40 @@
+body{
+    background-color:#f0f2f5;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.ventana{
+    width:500px;
+    height:400px;
+}
+
+.figura-contenedor{
+    height:260px;
+}
+
+.figura{
+    width:120px;
+    height:120px;
+    background-color:#3498db;
+    transition:all .4s ease;
+}
+
+.circulo{
+    border-radius:50%;
+}
+
+.color-azul{
+    background-color:#3498db;
+}
+
+.color-verde{
+    background-color:#2ecc71;
+}
+
+.color-rojo{
+    background-color:#e74c3c;
+}
+
+button{
+    min-width:140px;
+}
